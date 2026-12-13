@@ -481,33 +481,192 @@
       100% { transform: translateY(-7px); }
     }
 
+    /* ТИПОГРАФІЧНИЙ ПІДПИС НАЗВ СОРТІВ (НЕ СХОЖИЙ НА КНОПКИ) */
     .corn-labels-row {
       display: flex;
-      gap: 8px;
+      gap: 12px;
+      align-items: center;
       justify-content: center;
       flex-wrap: wrap;
-      margin-bottom: 10px;
+      margin: 4px auto 12px;
+      padding: 6px 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.18);
       position: relative;
       z-index: 3;
+      pointer-events: none;
+      user-select: none;
     }
 
-    .corn-pill-tag {
-      background: rgba(0, 0, 0, 0.45);
-      border: 1px solid rgba(255, 212, 0, 0.35);
-      color: #ffd400;
-      font-size: 11px;
+    .corn-caption-item {
+      font-size: 13px;
       font-weight: 700;
-      padding: 4px 11px;
-      border-radius: 20px;
-      letter-spacing: 0.4px;
+      letter-spacing: 0.6px;
+      color: #ffd400;
     }
 
-    .corn-pill-tag.white-tag {
+    .corn-caption-item.white-caption {
       color: #f8fafc;
-      border-color: rgba(255, 255, 255, 0.35);
     }
 
-    /* ================= SECTIONS & CARDS ================= */
+    .corn-caption-sep {
+      color: rgba(255, 255, 255, 0.42);
+      font-size: 13px;
+    }
+
+        /* ================= PROMO SECTION («КОД ЗЕРНА» & TELEGRAM BOT) ================= */
+    .nav-tab.promo-tab {
+      background: rgba(255, 212, 0, 0.14);
+      border-color: rgba(255, 212, 0, 0.4);
+      color: #ffd400;
+    }
+
+    .nav-tab.promo-tab.active-tab {
+      background: #ffd400;
+      color: #0a2908;
+      border-color: #ffd400;
+    }
+
+    .promo-banner-card {
+      background: radial-gradient(circle at 85% 25%, #195715 0%, #092607 80%);
+      color: #ffffff;
+      border-radius: 26px;
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 32px;
+      align-items: center;
+      border: 1px solid rgba(255, 212, 0, 0.35);
+      box-shadow: 0 18px 44px rgba(9, 38, 7, 0.25);
+      margin-bottom: 34px;
+    }
+
+    .promo-banner-card h2 {
+      font-size: 32px;
+      line-height: 1.18;
+      margin: 12px 0 14px;
+      color: #ffffff;
+    }
+
+    .promo-banner-card h2 span {
+      color: #ffd400;
+    }
+
+    .promo-banner-card p {
+      font-size: 15.5px;
+      color: #f1f5f9;
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    .promo-slogans {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .promo-slogan-pill {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 212, 0, 0.32);
+      color: #fef08a;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .btn-telegram {
+      background: linear-gradient(135deg, #2aabee 0%, #229ed9 100%);
+      color: #ffffff;
+      border: none;
+      padding: 13px 24px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      box-shadow: 0 8px 22px rgba(34, 158, 217, 0.38);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+    }
+
+    .btn-telegram:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(34, 158, 217, 0.52);
+      filter: brightness(1.06);
+    }
+
+    .promo-ornament-box {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 212, 0, 0.3);
+      border-radius: 22px;
+      padding: 24px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .promo-steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-bottom: 32px;
+    }
+
+    .promo-step-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    .promo-step-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--brand-primary);
+      color: #ffd400;
+      font-weight: 800;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+
+    .promo-step-card h3 {
+      font-size: 17px;
+      margin-bottom: 8px;
+      color: var(--text-main);
+    }
+
+    .promo-step-card p {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    .home-promo-strip {
+      margin-top: 34px;
+      background: var(--bg-surface);
+      border: 1.5px solid rgba(22, 163, 74, 0.35);
+      border-radius: 22px;
+      padding: 26px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      box-shadow: 0 8px 26px rgba(10, 41, 8, 0.06);
+    }
+
+/* ================= SECTIONS & CARDS ================= */
     .content-section {
       padding: 55px 5%;
       max-width: 1240px;
@@ -1219,10 +1378,10 @@
     }
 
     @media (max-width: 860px) {
-      .hero, .calc-container {
+      .hero, .calc-container, .promo-banner-card {
         grid-template-columns: 1fr;
       }
-      .hero h1 { font-size: 30px; }
+      .hero h1, .promo-banner-card h2 { font-size: 28px; }
       .calc-header-row {
         flex-direction: column;
         text-align: center;
@@ -1281,6 +1440,7 @@
     <nav>
       <button class="nav-tab active-tab" data-page="page-home" onclick="navigateTo('page-home')" data-i18n="nav_home">Головна</button>
       <button class="nav-tab" data-page="page-products" onclick="navigateTo('page-products')" data-i18n="nav_products">Продукція та Ціни</button>
+      <button class="nav-tab promo-tab" data-page="page-promo" onclick="navigateTo('page-promo')" data-i18n="nav_promo">Акція</button>
       <button class="nav-tab" data-page="page-science" onclick="navigateTo('page-science')" data-i18n="nav_science">КБЖВ та Наука</button>
       <button class="nav-tab" data-page="page-order" onclick="navigateTo('page-order')" data-i18n="nav_order">Замовлення</button>
     </nav>
@@ -1346,10 +1506,11 @@
                   <stop offset="45%" stop-color="#1d4ed8"/>
                   <stop offset="100%" stop-color="#1e3a8a"/>
                 </linearGradient>
-                <linearGradient id="whiteKernel" x1="0" y1="0" x2="1" y2="1">
+                <!-- Контрастний об'ємний градієнт для білих зерен -->
+                <linearGradient id="whiteKernel" x1="0.15" y1="0.1" x2="0.9" y2="0.95">
                   <stop offset="0%" stop-color="#ffffff"/>
-                  <stop offset="55%" stop-color="#f1f5f9"/>
-                  <stop offset="100%" stop-color="#cbd5e1"/>
+                  <stop offset="55%" stop-color="#e2e8f0"/>
+                  <stop offset="100%" stop-color="#94a3b8"/>
                 </linearGradient>
                 <linearGradient id="silkGrad" x1="0" y1="1" x2="0" y2="0">
                   <stop offset="0%" stop-color="#d97706"/>
@@ -1361,8 +1522,9 @@
               <g transform="translate(238, 146) rotate(16)">
                 <path d="M-8,-98 C-14,-118 -4,-130 -10,-140 M0,-100 C2,-122 10,-132 6,-144 M8,-98 C16,-116 22,-125 18,-138"
                       stroke="url(#silkGrad)" stroke-width="2.2" fill="none" stroke-linecap="round"/>
-                <ellipse cx="0" cy="-12" rx="34" ry="86" fill="#e2e8f0"/>
-                <g>
+                <!-- Темна міжзернова основа для чіткої видимості кожного білого зернятка -->
+                <ellipse cx="0" cy="-12" rx="34" ry="86" fill="#233026"/>
+                <g stroke="#475569" stroke-width="0.9">
                   <rect x="-22" y="-76" width="13" height="10" rx="5" fill="url(#whiteKernel)"/>
                   <rect x="-6.5" y="-77" width="13" height="10" rx="5" fill="url(#whiteKernel)"/>
                   <rect x="9" y="-76" width="13" height="10" rx="5" fill="url(#whiteKernel)"/>
@@ -1385,6 +1547,10 @@
                   <rect x="-7" y="6" width="14" height="10" rx="5" fill="url(#whiteKernel)"/>
                   <rect x="10" y="7" width="14" height="10" rx="5" fill="url(#whiteKernel)"/>
                 </g>
+                <!-- Перламутрові відблиски на білих зернах -->
+                <circle cx="-11" cy="-46" r="1.8" fill="#ffffff"/>
+                <circle cx="8" cy="-32" r="1.8" fill="#ffffff"/>
+                <circle cx="-11" cy="-18" r="1.8" fill="#ffffff"/>
                 <path d="M0,92 C-42,74 -58,20 -44,-44 C-32,-12 -18,16 0,34 Z" fill="url(#huskDark)"/>
                 <path d="M0,92 C44,72 62,15 46,-48 C34,-14 18,16 0,34 Z" fill="url(#huskLight)"/>
                 <path d="M-4,92 C-24,78 -30,45 -18,22 C-8,36 4,40 16,24 C28,46 22,78 4,92 Z" fill="#15803d"/>
@@ -1441,15 +1607,16 @@
               <g>
                 <ellipse cx="98" cy="242" rx="8" ry="6" transform="rotate(-24 98 242)" fill="url(#yellowKernel)"/>
                 <ellipse cx="116" cy="250" rx="7.5" ry="5.5" transform="rotate(15 116 250)" fill="url(#blueKernel)"/>
-                <ellipse cx="272" cy="245" rx="8" ry="6" transform="rotate(22 272 245)" fill="url(#whiteKernel)"/>
+                <ellipse cx="272" cy="245" rx="8.5" ry="6.2" transform="rotate(22 272 245)" fill="url(#whiteKernel)" stroke="#334155" stroke-width="1"/>
                 <ellipse cx="290" cy="236" rx="7" ry="5.2" transform="rotate(-18 290 236)" fill="url(#yellowKernel)"/>
               </g>
             </svg>
           </div>
 
           <div class="corn-labels-row">
-            <span class="corn-pill-tag">🇺🇦 Вишиванка F1</span>
-            <span class="corn-pill-tag white-tag">🌾 Білозерна Куліш F1</span>
+            <span class="corn-caption-item">Вишиванка F1</span>
+            <span class="corn-caption-sep">•</span>
+            <span class="corn-caption-item white-caption">Білозерна Куліш F1</span>
           </div>
 
           <div style="font-size:12px; color:#f1f5f9;" data-i18n="brand_card_hint">
@@ -1480,6 +1647,21 @@
             <p data-i18n="pillar3_desc">Понад 10 років спільної селекції, лабораторні протоколи вмісту білка та супровід фахівців з біології, права й менеджменту.</p>
           </div>
         </div>
+
+        <!-- Швидкий перехід до акції з головної -->
+        <div class="home-promo-strip">
+          <div>
+            <span class="product-tag" style="margin-bottom:6px;" data-i18n="promo_tag">Акція «Код Зерна»</span>
+            <h3 style="font-size:21px; margin-bottom:4px;" data-i18n="home_promo_title">Кожен качан «Вишиванки» має свій неповторний орнамент</h3>
+            <p style="font-size:14px; color:var(--text-muted);" data-i18n="home_promo_desc">Відскануй фото качана в нашому Telegram-боті та отримай особистий візерунок-оберіг із розшифровкою символів.</p>
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <button type="button" class="btn-details" style="flex:none; padding:12px 18px;" onclick="navigateTo('page-promo')" data-i18n="btn_promo_details">Умови акції</button>
+            <a href="https://t.me/vishivankascanbot" target="_blank" rel="noopener noreferrer" class="btn-telegram" data-i18n="btn_tg_bot_short">
+              ✈️ Сканувати в @vishivankascanbot
+            </a>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -1503,7 +1685,82 @@
       </div>
     </div>
 
-    <!-- ================= СТОРІНКА 3: КБЖВ ТА НАУКА ================= -->
+        <!-- ================= СТОРІНКА: АКЦІЯ «КОД ЗЕРНА» ================= -->
+    <div id="page-promo" class="page-view">
+      <div class="content-section">
+        <div class="promo-banner-card">
+          <div>
+            <span class="badge" data-i18n="promo_badge">АКЦІЯ • КОД ЗЕРНА / BORN EMBROIDERED</span>
+            <h2 data-i18n-html="promo_title">Вишита природою: <span>кожен качан має свій код</span></h2>
+            <p data-i18n="promo_desc">
+              Кожен качан синьо-жовтої кукурудзи «Вишиванка» народжується з неповторним розташуванням зерен — наче відбиток пальця. Зроби фото качана та надішли нашому Telegram-боту: він зчитає кольоровий візерунок зерна, перетворить його на особистий український орнамент-оберіг («Мій Код Зерна») і розшифрує значення символів.
+            </p>
+            <div class="promo-slogans">
+              <span class="promo-slogan-pill" data-i18n="promo_sl1">«Вишита природою»</span>
+              <span class="promo-slogan-pill" data-i18n="promo_sl2">«Кожен качан має свій код»</span>
+              <span class="promo-slogan-pill" data-i18n="promo_sl3">«Банош, на якому трималось козацтво»</span>
+            </div>
+            <div class="hero-actions">
+              <a href="https://t.me/vishivankascanbot" target="_blank" rel="noopener noreferrer" class="btn-telegram" data-i18n="btn_tg_bot">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                <span>Відкрити бота @vishivankascanbot</span>
+              </a>
+              <button type="button" class="btn-secondary" onclick="navigateTo('page-order')" data-i18n="btn_promo_order">Замовити «Вишиванку» та Банош</button>
+            </div>
+          </div>
+
+          <!-- Візуальний приклад «Мій Код Зерна» -->
+          <div class="promo-ornament-box">
+            <div style="font-size:11px; letter-spacing:1.4px; text-transform:uppercase; color:#ffd400; font-weight:700;" data-i18n="promo_card_lbl">
+              Приклад генерації орнаменту
+            </div>
+            <svg width="150" height="150" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="6" width="108" height="108" rx="18" fill="rgba(10,41,8,0.65)" stroke="rgba(255,212,0,0.45)" stroke-width="2"/>
+              <rect x="52" y="18" width="16" height="16" rx="4" fill="#ffd400"/>
+              <rect x="34" y="36" width="16" height="16" rx="4" fill="#2563eb"/>
+              <rect x="52" y="36" width="16" height="16" rx="4" fill="#ffffff"/>
+              <rect x="70" y="36" width="16" height="16" rx="4" fill="#2563eb"/>
+              <rect x="16" y="54" width="16" height="16" rx="4" fill="#ffd400"/>
+              <rect x="34" y="54" width="16" height="16" rx="4" fill="#ffffff"/>
+              <rect x="52" y="54" width="16" height="16" rx="4" fill="#ffd400"/>
+              <rect x="70" y="54" width="16" height="16" rx="4" fill="#ffffff"/>
+              <rect x="88" y="54" width="16" height="16" rx="4" fill="#ffd400"/>
+              <rect x="34" y="72" width="16" height="16" rx="4" fill="#2563eb"/>
+              <rect x="52" y="72" width="16" height="16" rx="4" fill="#ffffff"/>
+              <rect x="70" y="72" width="16" height="16" rx="4" fill="#2563eb"/>
+              <rect x="52" y="90" width="16" height="16" rx="4" fill="#ffd400"/>
+            </svg>
+            <div style="font-size:13px; font-weight:700; color:#ffffff;" data-i18n="promo_card_name">«Мій Код Зерна» • Ружа та Хвиля</div>
+            <div style="font-size:12px; color:#d1fae5;" data-i18n="promo_card_sub">Натисни кнопку зліва, щоб просканувати свій качан</div>
+          </div>
+        </div>
+
+        <div class="section-header" style="margin-top:10px;">
+          <h2 data-i18n="promo_how_title">Як взяти участь в акції за 3 кроки</h2>
+          <p data-i18n="promo_how_sub">Проста цифрова механіка, що поєднує українські етнографічні символи та сучасний суперфуд.</p>
+        </div>
+
+        <div class="promo-steps-grid">
+          <div class="promo-step-card">
+            <div class="promo-step-num">1</div>
+            <h3 data-i18n="step1_title">Сфотографуй качан</h3>
+            <p data-i18n="step1_desc">Зроби фото качана синьо-жовтої кукурудзи «Вишиванка» (на ринку, в ресторані чи з упаковки) та надішли його в бот @vishivankascanbot.</p>
+          </div>
+          <div class="promo-step-card">
+            <div class="promo-step-num">2</div>
+            <h3 data-i18n="step2_title">Отримай «Мій Код Зерна»</h3>
+            <p data-i18n="step2_desc">Алгоритм зчитає розкладку кольорових зерен, переведе її в сітку української вишивки (дерево життя, ружа, хвиля) та пояснить значення твого коду.</p>
+          </div>
+          <div class="promo-step-card">
+            <div class="promo-step-num">3</div>
+            <h3 data-i18n="step3_title">Збережи оберіг та скуштуй Банош</h3>
+            <p data-i18n="step3_desc">Завантаж готовий візерунок на аватарку чи схему для вишивання та замов високобілковий Білий банош із того ж селекційного поля.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+<!-- ================= СТОРІНКА 3: КБЖВ ТА НАУКА ================= -->
     <div id="page-science" class="page-view">
       <div class="content-section">
         <div class="section-header">
@@ -2045,12 +2302,12 @@
       if (type === 'bicolor') {
         return `<svg width="${size}" height="${size}" viewBox="0 0 110 140">
           <rect x="48" y="18" width="14" height="11" rx="5" fill="#facc15"/>
-          <rect x="39" y="32" width="14" height="11" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
+          <rect x="39" y="32" width="14" height="11" rx="5" fill="#ffffff" stroke="#64748b" stroke-width="0.9"/>
           <rect x="57" y="32" width="14" height="11" rx="5" fill="#facc15"/>
           <rect x="33" y="46" width="13" height="11" rx="5" fill="#facc15"/>
-          <rect x="48.5" y="46" width="13" height="11" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
+          <rect x="48.5" y="46" width="13" height="11" rx="5" fill="#ffffff" stroke="#64748b" stroke-width="0.9"/>
           <rect x="64" y="46" width="13" height="11" rx="5" fill="#facc15"/>
-          <rect x="32" y="60" width="13" height="11" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
+          <rect x="32" y="60" width="13" height="11" rx="5" fill="#ffffff" stroke="#64748b" stroke-width="0.9"/>
           <rect x="48.5" y="60" width="13" height="11" rx="5" fill="#facc15"/>
           <rect x="65" y="60" width="13" height="11" rx="5" fill="#facc15"/>
           <path d="M55 128C32 122 18 96 22 62C30 82 42 98 55 106V128Z" fill="#22c55e"/>
@@ -2059,15 +2316,15 @@
       }
       if (type === 'white_sweet' || type === 'white_grain') {
         return `<svg width="${size}" height="${size}" viewBox="0 0 110 140">
-          <rect x="48" y="18" width="14" height="11" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-          <rect x="39" y="32" width="14" height="11" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
-          <rect x="57" y="32" width="14" height="11" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-          <rect x="33" y="46" width="13" height="11" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-          <rect x="48.5" y="46" width="13" height="11" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
-          <rect x="64" y="46" width="13" height="11" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-          <rect x="32" y="60" width="13" height="11" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
-          <rect x="48.5" y="60" width="13" height="11" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-          <rect x="65" y="60" width="13" height="11" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+          <rect x="48" y="18" width="14" height="11" rx="5" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+          <rect x="39" y="32" width="14" height="11" rx="5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.1"/>
+          <rect x="57" y="32" width="14" height="11" rx="5" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+          <rect x="33" y="46" width="13" height="11" rx="5" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+          <rect x="48.5" y="46" width="13" height="11" rx="5" fill="#e2e8f0" stroke="#64748b" stroke-width="1.1"/>
+          <rect x="64" y="46" width="13" height="11" rx="5" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+          <rect x="32" y="60" width="13" height="11" rx="5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.1"/>
+          <rect x="48.5" y="60" width="13" height="11" rx="5" fill="#ffffff" stroke="#64748b" stroke-width="1.1"/>
+          <rect x="65" y="60" width="13" height="11" rx="5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.1"/>
           <path d="M55 128C32 122 18 96 22 62C30 82 42 98 55 106V128Z" fill="#16a34a"/>
           <path d="M55 128C78 122 92 96 88 62C80 82 68 98 55 106V128Z" fill="#065f46"/>
         </svg>`;
@@ -2075,10 +2332,10 @@
       if (type === 'grits') {
         return `<svg width="${size}" height="${size}" viewBox="0 0 110 105">
           <path d="M22 52 C22 78, 88 78, 88 52 Z" fill="#0a2908"/>
-          <ellipse cx="55" cy="52" rx="33" ry="9" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
-          <circle cx="48" cy="50" r="2.2" fill="#cbd5e1"/>
-          <circle cx="57" cy="52" r="2.2" fill="#cbd5e1"/>
-          <circle cx="63" cy="49" r="2.2" fill="#cbd5e1"/>
+          <ellipse cx="55" cy="52" rx="33" ry="9" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+          <circle cx="48" cy="50" r="2.2" fill="#94a3b8"/>
+          <circle cx="57" cy="52" r="2.2" fill="#94a3b8"/>
+          <circle cx="63" cy="49" r="2.2" fill="#94a3b8"/>
         </svg>`;
       }
       if (type === 'flour') {
@@ -2270,6 +2527,7 @@
         float_order: 'Замовити',
         nav_home: 'Головна',
         nav_products: 'Продукція та Ціни',
+        nav_promo: 'Акція',
         nav_science: 'КБЖВ та Наука',
         nav_order: 'Замовлення',
         badge_prot: '13–14% ПРОТЕЇНУ (ТІЛЬКИ В СУХОМУ ВИГЛЯДІ)',
@@ -2292,6 +2550,29 @@
         pillar3_tag: 'Наукове підтвердження',
         pillar3_title: 'Співпраця з ВДПУ ім. М. Коцюбинського',
         pillar3_desc: 'Понад 10 років спільної селекції, лабораторні протоколи вмісту білка та супровід фахівців з біології, права й менеджменту.',
+        promo_tag: 'Акція «Код Зерна»',
+        home_promo_title: 'Кожен качан «Вишиванки» має свій неповторний орнамент',
+        home_promo_desc: 'Відскануй фото качана в нашому Telegram-боті та отримай особистий візерунок-оберіг із розшифровкою символів.',
+        btn_promo_details: 'Умови акції',
+        btn_tg_bot_short: '✈️ Сканувати в @vishivankascanbot',
+        promo_badge: 'АКЦІЯ • КОД ЗЕРНА / BORN EMBROIDERED',
+        promo_title: 'Вишита природою: <span>кожен качан має свій код</span>',
+        promo_desc: 'Кожен качан синьо-жовтої кукурудзи «Вишиванка» народжується з неповторним розташуванням зерен — наче відбиток пальця. Зроби фото качана та надішли нашому Telegram-боту: він зчитає кольоровий візерунок зерна, перетворить його на особистий український орнамент-оберіг («Мій Код Зерна») і розшифрує значення символів.',
+        promo_sl1: '«Вишита природою»',
+        promo_sl2: '«Кожен качан має свій код»',
+        promo_sl3: '«Банош, на якому трималось козацтво»',
+        btn_promo_order: 'Замовити «Вишиванку» та Банош',
+        promo_card_lbl: 'Приклад генерації орнаменту',
+        promo_card_name: '«Мій Код Зерна» • Ружа та Хвиля',
+        promo_card_sub: 'Натисни кнопку зліва, щоб просканувати свій качан',
+        promo_how_title: 'Як взяти участь в акції за 3 кроки',
+        promo_how_sub: 'Проста цифрова механіка, що поєднує українські етнографічні символи та сучасний суперфуд.',
+        step1_title: 'Сфотографуй качан',
+        step1_desc: 'Зроби фото качана синьо-жовтої кукурудзи «Вишиванка» (на ринку, в ресторані чи з упаковки) та надішли його в бот @vishivankascanbot.',
+        step2_title: 'Отримай «Мій Код Зерна»',
+        step2_desc: 'Алгоритм зчитає розкладку кольорових зерен, переведе її в сітку української вишивки (дерево життя, ружа, хвиля) та пояснить значення твого коду.',
+        step3_title: 'Збережи оберіг та скуштуй Банош',
+        step3_desc: 'Завантаж готовий візерунок на аватарку чи схему для вишивання та замов високобілковий Білий банош із того ж селекційного поля.',
         prod_title: 'Каталог сортів та продукції ПП «МНАГОР»',
         prod_sub: 'Натисніть «Картка товару», щоб переглянути повний опис сорту, характеристики та сітку цін за фасуванням, або одразу оформіть замовлення.',
         flt_all: 'Усі позиції (9)',
@@ -2327,6 +2608,7 @@
         float_order: 'Order',
         nav_home: 'Home',
         nav_products: 'Products & Prices',
+        nav_promo: 'Promo',
         nav_science: 'Nutrition & Science',
         nav_order: 'Order Samples',
         badge_prot: '13–14% PROTEIN (DRY WEIGHT ONLY)',
@@ -2349,6 +2631,29 @@
         pillar3_tag: 'Scientific Backing',
         pillar3_title: 'Partnership with VDPU University',
         pillar3_desc: 'Over 10 years of breeding research, verified laboratory protein protocols, and expert support in biology, IP law, and management.',
+        promo_tag: '"Grain Code" Promo',
+        home_promo_title: 'Every "Vyshyvanka" cob has its own unique embroidery pattern',
+        home_promo_desc: 'Scan a photo of your cob in our Telegram bot to generate a personal traditional ornament with symbol meanings.',
+        btn_promo_details: 'Promo Details',
+        btn_tg_bot_short: '✈️ Scan in @vishivankascanbot',
+        promo_badge: 'PROMO • GRAIN CODE / BORN EMBROIDERED',
+        promo_title: 'Born Embroidered: <span>Every Cob Has Its Own Code</span>',
+        promo_desc: 'Every blue-and-yellow "Vyshyvanka" cob grows with a one-of-a-kind kernel arrangement — like a fingerprint. Snap a photo of the cob and send it to our Telegram bot: it reads the kernel colors, transforms them into your personal Ukrainian embroidery ornament ("My Grain Code"), and decodes its traditional symbols.',
+        promo_sl1: '"Born Embroidered"',
+        promo_sl2: '"Every cob has its own code"',
+        promo_sl3: '"Ukraine’s living ornament you can eat"',
+        btn_promo_order: 'Order "Vyshyvanka" & Banosh',
+        promo_card_lbl: 'Sample Ornament Output',
+        promo_card_name: '"My Grain Code" • Rose & Wave',
+        promo_card_sub: 'Click the Telegram button on the left to scan your cob',
+        promo_how_title: 'How to Join in 3 Simple Steps',
+        promo_how_sub: 'Interactive digital storytelling uniting Ukrainian ethnographic heritage with a modern superfood.',
+        step1_title: 'Take a Photo of the Cob',
+        step1_desc: 'Snap a photo of a blue-and-yellow "Vyshyvanka" corn cob (at the market, restaurant, or from the pack) and send it to @vishivankascanbot.',
+        step2_title: 'Get "My Grain Code"',
+        step2_desc: 'The algorithm maps the colored kernels into a traditional Ukrainian embroidery grid (Tree of Life, Rose, Wave) and explains your personal pattern.',
+        step3_title: 'Save Your Talisman & Taste Banosh',
+        step3_desc: 'Download the generated ornament as an avatar or embroidery template, and order high-protein White Banosh from the same breeding line.',
         prod_title: 'Product & Hybrid Catalog by MNAGOR',
         prod_sub: 'Click "Product Card" to inspect full hybrid specs, descriptions, and seed pack pricing, or place an order directly.',
         flt_all: 'All Items (9)',
